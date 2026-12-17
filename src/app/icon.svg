@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Nexus EDU">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#16233f"/>
+      <stop offset="0.55" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#0e1730"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <!-- Four systems, ascending: AMS · GMS · EMS · SMS -->
+  <rect x="12" y="46" width="8" height="8" rx="3.5" fill="#3b82f6"/>
+  <rect x="24" y="38" width="8" height="16" rx="3.5" fill="#8b5cf6"/>
+  <rect x="36" y="30" width="8" height="24" rx="3.5" fill="#10b981"/>
+  <rect x="48" y="24" width="8" height="30" rx="3.5" fill="#f59e0b"/>
+  <!-- Graduation-cap diamond + tassel -->
+  <path d="M32 6.5 48.5 13.5 32 20.5 15.5 13.5Z" fill="#ffffff"/>
+  <path d="M46.5 15v7" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="46.5" cy="25" r="2.6" fill="#ffffff"/>
+</svg>
